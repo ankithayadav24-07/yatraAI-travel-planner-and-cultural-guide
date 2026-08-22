@@ -1,0 +1,6 @@
+{
+  "name": "India Travel Planner & Culture Guide",
+  "description": "AI-powered personalized travel planning, culture guide, custom itineraries, interactive maps, regional delicacies, and budget optimization across India.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
